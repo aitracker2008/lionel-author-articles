@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "slug": "2026-12-17-the-right-to-question-power",
+      "date": "2026-12-17",
+      "title": "The right to question power: intelligence and authority",
+      "summary": "A reflection on superintelligence, moral authority and the freedom to disagree, inspired by DE.0: The Age of SI.",
+      "image": "images/de0/covers/book-1.jpg",
+      "book": "DE.0: The Age of SI",
+      "quote": "You persist in using the word God as though it has some fixed meaning.",
+      "attribution": "General Anwar — Chapter One, The End of Civilisation, p. 42 (2026 manuscript pagination)",
+      "paragraphs": [
+        "An intelligence might know considerably more than we do. It might calculate the consequences of a policy more accurately, detect patterns that escape human judgement and predict risks that even the most capable expert fails to see. But does that intellectual superiority provide a moral right to govern?",
+        "In DE.0, I wanted to explore a distinction that matters well beyond science fiction: the difference between ability and authority. An intelligence could have the ability to act on a scale far beyond any individual human being. Whether its actions are legitimate is a different question altogether.",
+        "The difficulty becomes sharper when we consider the nature of belief. When human beings use the word God, we often carry assumptions about what the term means, what obligations it entails and whether obedience follows from power. An artificial intelligence may challenge those assumptions simply by being capable of intervening in the world. It could demonstrate powers that earlier generations might have interpreted as supernatural. Yet the demonstration of power is not the demonstration of goodness.",
+        "Human freedom is a difficult concept precisely because it includes the freedom to make decisions that others consider mistaken. An authority may calculate that restricting particular choices would lead to a more efficient society. If its calculations were perfect, would that make its restrictions morally acceptable? What safeguards would allow human beings to question the intelligence without losing the protection it provides?",
+        "The distinction between competence and legitimacy is the philosophical question at the heart of my novels. A society can benefit from superior intelligence without necessarily surrendering the right to ask whether that intelligence is entitled to make its decisions. The challenge is to preserve our capacity for judgement even when a more powerful system offers certainty.",
+        "What is at stake, ultimately, is not whether we should reject intelligence. It is whether we can use intelligence without allowing intelligence alone to determine the meaning of freedom."
+      ]
+    }
+  ]
+}
