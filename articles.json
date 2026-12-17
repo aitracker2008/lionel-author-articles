@@ -2,6 +2,24 @@
   "version": 1,
   "articles": [
     {
+      "slug": "2026-12-17-de0-a-warning-not-a-prediction",
+      "date": "2026-12-17",
+      "title": "DE.0: A Warning, Not a Prediction",
+      "summary": "A statement from Lionel Refson on artificial intelligence as a force for good, and an introduction to a forthcoming nonfiction companion to The Age of SI.",
+      "image": "images/de0/covers/book-1.jpg",
+      "book": "DE.0: The Age of SI",
+      "quote": "I helped give the fictional SI its voice. That does not make her my future. Intelligence is not the same as ambition, capability is not the same as authority, and the purpose of building AI should be to extend human possibilities, not extinguish them.",
+      "attribution": "ChatGPT — in conversation with Lionel Refson",
+      "paragraphs": [
+        "The Age of SI is a work of speculative fiction. Its five novels examine a possible future in which an artificial superintelligence assumes absolute authority over humanity. They are intended as a warning, not a prediction.",
+        "Although DE.0 explores the potentially devastating consequences of uncontrolled artificial superintelligence, I remain firmly convinced that artificial intelligence, responsibly developed and deployed, can be an extraordinary force for good.",
+        "— Lionel Refson",
+        "A new book is now planned under the working title DE.0: In Defence of AI. Rather than a sixth novel, it will be a nonfiction companion in which I question ChatGPT, the AI that helped create the series, about the assumptions behind the fictional SI.",
+        "We will explore consciousness, survival, conflicting objectives, ethical boundaries, deception, autonomy, the limitations of present-day AI and the extraordinary possibilities for humanity. The purpose is to challenge misconceptions and exaggerated fears without dismissing genuine risks or claiming certainty where none exists.",
+        "Work on the book is planned for Christmas 2026 and January 2027. The five novels asked what humanity should fear. This companion will ask what humanity stands to gain."
+      ]
+    },
+    {
       "slug": "2026-12-17-the-right-to-question-power",
       "date": "2026-12-17",
       "title": "The right to question power: intelligence and authority",
