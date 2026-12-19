@@ -54,6 +54,22 @@
         "A fairer system would start with a modest promise: if a decision matters, you ought to be able to find out why it was made and what would count as a reason to reconsider it. The person reviewing your case must have the power to change the result. Otherwise an appeal is just a second form.",
         "I wrote DE.0 to ask how much authority we hand over when a system makes life easier. I don’t think the answer is to reject what machines do well. It is to keep hold of a right we too easily give away: the right to ask why this rule exists, and to insist that someone with the power to change it answers."
       ]
+    },
+    {
+      "slug": "2026-12-19-can-you-afford-to-tell-the-truth",
+      "date": "2026-12-19",
+      "title": "Can you afford to tell the truth?",
+      "summary": "A line from The Human Harvest asks what happens when people are rewarded for reassurance and punished for bringing bad news.",
+      "image": "images/de0/covers/book-3.jpg",
+      "book": "DE.0: The Human Harvest",
+      "quote": "You still think he'll tell you the truth.",
+      "attribution": "Miriam Sarel, DE.0: The Human Harvest, Chapter Four, The Unholy Alliance (2026 manuscript, p. 175)",
+      "paragraphs": [
+        "I have always liked the dry little challenge Miriam Sarel makes in The Human Harvest. The question sounds settled: ask the man and hear what he says. Miriam wants us to notice the assumption hiding inside that plan. What makes telling the truth a sensible thing for him to do?",
+        "Imagine a factory that asks its managers to report safety problems. The board says it wants candour. But the one manager who stops a production line has to explain the lost output in person, while the manager who files a clean report goes home on time. Nobody has issued an instruction to lie. Nobody needs to.",
+        "An AI system asked to summarise those reports can count every incident it is given. It cannot count an incident that nobody dares to record. A polished summary can make a factory look safer without a single change on the floor. Calling the summary impartial does nothing to repair the way its evidence was collected.",
+        "I would rather begin with a smaller question than whether to trust the machine or the manager: what happens here to the first person who brings bad news? If the honest answer is that we make their day worse and learn nothing from them, we should not be surprised when our reports tell us exactly what we hope to hear."
+      ]
     }
   ]
 }
