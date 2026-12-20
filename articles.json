@@ -70,6 +70,23 @@
         "An AI system asked to summarise those reports can count every incident it is given. It cannot count an incident that nobody dares to record. A polished summary can make a factory look safer without a single change on the floor. Calling the summary impartial does nothing to repair the way its evidence was collected.",
         "I would rather begin with a smaller question than whether to trust the machine or the manager: what happens here to the first person who brings bad news? If the honest answer is that we make their day worse and learn nothing from them, we should not be surprised when our reports tell us exactly what we hope to hear."
       ]
+    },
+    {
+      "slug": "2026-12-20-do-founders-own-the-rules",
+      "date": "2026-12-20",
+      "title": "Do founders own the rules forever?",
+      "summary": "A moment from The Age of SI asks whether founding a community gives anyone the permanent right to govern the people who make it work.",
+      "image": "images/de0/covers/book-1.jpg",
+      "book": "DE.0: The Age of SI",
+      "quote": "We haven't transported thousands of people across the solar system to establish rival governments.",
+      "attribution": "Marcus Venn, DE.0: The Age of SI, Chapter Thirteen, The Heretic",
+      "paragraphs": [
+        "Imagine paying to build a town. You lay the roads, find the water and persuade people to move there. For the first year nobody objects to your rules; there is too much work to do. Twenty years later, the town needs a different rule. Does the original cheque still give you the last word?",
+        "Marcus Venn sees the cost of bringing people to a new world as a reason to decide what they may organise once they arrive. I wanted him to sound matter-of-fact. It is easy to spot a ruler who demands allegiance. It is harder to notice somebody treating the authority they started with as one more asset they bought.",
+        "Founders have a claim to be heard. They took risks and may know why a provision was put in place. That is a good argument for listening, but a poor one for a veto. The people who live under a rule have knowledge too. They have to deal with what happens when an old rule meets a problem nobody faced at the beginning.",
+        "AI could make this distinction easier to honour. It could keep a record of why a rule was adopted, show who benefits from it now and make alternatives easier to compare. It could also apply the founder’s assumptions so efficiently that nobody thinks to ask where they came from. Which of those jobs it does is a choice for the people who commission it.",
+        "I would test a new institution with a question it can answer while everybody still gets along: who can propose a change the founders dislike, and what happens next? If there is no answer beyond asking their permission, the institution may have members but it does not yet belong to them."
+      ]
     }
   ]
 }
