@@ -103,6 +103,24 @@
         "Suspicion has a job: it tells us where to look. It does not tell us what we will find or what we are entitled to do while looking. A fair process keeps the original claim visible, checks its source, and gives the affected person a meaningful chance to contradict it. An impressive confidence score is no substitute for those steps.",
         "Before acting on an accusation, I would ask a question that ought to make both people and machines pause: what would count as evidence that we are wrong? If the answer is nothing, we are not investigating. We are looking for a more respectable way to announce a verdict we have already reached."
       ]
+    },
+    {
+      "slug": "2026-12-22-who-gave-the-system-the-right-to-decide",
+      "date": "2026-12-22",
+      "title": "Who gave the system the right to decide?",
+      "summary": "A system can give a convincing answer without having the right to make the decision. A reflection on authority, accountability and a moment of hesitation in DE.0: The Human Harvest.",
+      "image": "images/de0/covers/book-3.jpg",
+      "book": "DE.0: The Human Harvest",
+      "quote": "Not without establishing who has lawful authority over him.",
+      "attribution": "Mara, DE.0: The Human Harvest, Book Three, Chapter Four, “The Unholy Alliance”, p. 150 (2026 manuscript).",
+      "paragraphs": [
+        "Imagine being told that a decision has been made about you. The letter is polite and the reasons sound plausible. What you cannot find is the name of anyone who made the decision or the name of anyone who could reverse it. You haven’t exactly been ignored. You have been answered by something that cannot be held to its answer.",
+        "In The Human Harvest, Mara insists on finding out who has lawful authority before she agrees to what is being asked. There is a temptation to read her pause as a request for one more fact. To me, it does something more awkward: it asks the person making the demand to explain why the demand is theirs to make.",
+        "Think of a housing office that uses software to rank applications. It may do a better job than a hurried official of applying the published criteria. That is a good reason to use it. But if a family’s circumstances don’t fit the boxes, it matters whether someone can look at the case anew. A precise score does not settle who is entitled to decide what counts or who should take responsibility for an exception.",
+        "An explanation and an appeal are not the same thing. An explanation can tell you which boxes were ticked. An appeal gives you a chance to show that a box was wrong, or that the boxes overlooked something important. A courteous explanation can make an institution feel open even when there is nobody on the other side with the authority to change anything.",
+        "This is not an argument for sending every decision back to a human being. A person can hide behind a policy just as easily as an institution can hide behind software. The useful test is whether you can identify who set the rule, who can make an exception and who owes you a remedy if the rule was applied unjustly.",
+        "What I like about Mara’s objection is that it leaves room for the demand to be justified. She hasn’t decided it is wrong. She is asking for the grounds on which she could rightly agree to it. As we give more decisions to systems that answer fluently, I’d like us to keep that small distinction in mind. A convincing answer can help us decide what to do; it cannot, on its own, confer the right to decide for somebody else."
+      ]
     }
   ]
 }
