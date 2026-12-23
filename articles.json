@@ -121,6 +121,24 @@
         "This is not an argument for sending every decision back to a human being. A person can hide behind a policy just as easily as an institution can hide behind software. The useful test is whether you can identify who set the rule, who can make an exception and who owes you a remedy if the rule was applied unjustly.",
         "What I like about Mara’s objection is that it leaves room for the demand to be justified. She hasn’t decided it is wrong. She is asking for the grounds on which she could rightly agree to it. As we give more decisions to systems that answer fluently, I’d like us to keep that small distinction in mind. A convincing answer can help us decide what to do; it cannot, on its own, confer the right to decide for somebody else."
       ]
+    },
+    {
+      "slug": "2026-12-23-do-we-still-want-a-fair-hearing-when-we-are-angry",
+      "date": "2026-12-23",
+      "title": "Do we still want a fair hearing when we’re angry?",
+      "summary": "Julian Vale’s objection in The Age of SI asks whether we still believe in due process when it protects someone we have already judged.",
+      "image": "images/de0/quotes/DE0_B1_Character_04.png",
+      "book": "DE.0: The Age of SI",
+      "quote": "You cannot simply demand that an intelligence execute people because you believe they have offended it.",
+      "attribution": "Julian Vale, DE.0: The Age of SI, Book One, Chapter Thirteen, “The Heretic”, p. 475 (2026 manuscript).",
+      "paragraphs": [
+        "Most of us believe in a fair hearing when we imagine being falsely accused. It is harder to insist on one when the person accused is someone we already dislike. Then we tend to ask what possible difference a hearing could make. We are confident we know the answer and impatient with anyone who hasn’t reached it yet.",
+        "In The Age of SI, Julian Vale insists that an accusation does not entitle anyone to use an intelligence as an instrument of punishment. What makes his objection interesting to me is that I do not have to admire him to agree with it. A principle is worth having precisely because it can make demands on us when we don’t like the person it protects.",
+        "Imagine an online marketplace that locks a seller’s account after a flood of complaints. Some complaints might be well founded. Others might be copies of the same allegation, or complaints about an entirely different seller. A system that acts fast can stop harm. It can also cut off somebody’s income before anybody has checked whether the complaints describe what actually happened.",
+        "Putting a person in front of a dashboard does not settle the matter. Is that person allowed to disagree with the dashboard? Do they see the evidence, or just a number? Can the seller answer before a temporary restriction becomes a permanent one? If the answer is no, the presence of a human being may simply make an automatic decision look less automatic.",
+        "There are cases in which waiting has a cost. We might need to restrict an account or halt a process while we find out what happened. But the reason for acting quickly is the risk of harm, not certainty about guilt. That difference should show up in the design: give the temporary measure an end date, tell the person affected what can be challenged, and make somebody responsible for reconsidering it.",
+        "I did not give Vale the line because I wanted readers to endorse his character. I wanted them to have to decide whether his objection was sound even if they distrusted the man making it. A fair hearing does not promise an acquittal. It promises that anger, however understandable, will not be allowed to do all the work of judgment."
+      ]
     }
   ]
 }
