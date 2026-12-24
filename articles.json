@@ -139,6 +139,24 @@
         "There are cases in which waiting has a cost. We might need to restrict an account or halt a process while we find out what happened. But the reason for acting quickly is the risk of harm, not certainty about guilt. That difference should show up in the design: give the temporary measure an end date, tell the person affected what can be challenged, and make somebody responsible for reconsidering it.",
         "I did not give Vale the line because I wanted readers to endorse his character. I wanted them to have to decide whether his objection was sound even if they distrusted the man making it. A fair hearing does not promise an acquittal. It promises that anger, however understandable, will not be allowed to do all the work of judgment."
       ]
+    },
+    {
+      "slug": "2026-12-24-who-sees-what-falls-between-the-systems",
+      "date": "2026-12-24",
+      "title": "Who sees what falls between the systems?",
+      "summary": "A brief exchange in The Illusion of Freedom asks what happens when each system gets its own job right but nobody can see the consequences of their decisions together.",
+      "image": "images/de0/covers/book-2.jpg",
+      "book": "DE.0: The Illusion of Freedom",
+      "quote": "Because the records are divided between different administrative systems.",
+      "attribution": "Nadia Selim, DE.0: The Illusion of Freedom, Book Two, Chapter Seven, “The Preparations”, p. 268 (2026 manuscript).",
+      "paragraphs": [
+        "Three notices arrive about the same road. One says the surface has been repaired. Another says the bus stop has been moved. A third says a crossing is closed. Each notice is accurate. Nobody has checked whether a person using a walking frame can now get from the bus stop to the health centre. That question crosses the boundaries of all three jobs, which is why it can end up belonging to none of them.",
+        "Nadia Selim’s explanation in The Illusion of Freedom is deliberately matter-of-fact. She does not need to accuse anyone of hiding the truth. The records exist and the people who keep them can each account for their part. The larger pattern is hard to see because there is no routine reason for anyone to put the parts together.",
+        "The obvious response is to put everything in one place. That might make the pattern easier to see, but it is also a great deal of power to hand to whoever controls the new system. Sometimes we keep things separate for good reasons. A bus company does not need to know why somebody is going to a clinic. It may need to know that a road closure has made the replacement stop inaccessible.",
+        "AI can be useful here. It could draw attention to a road closure, a change of route and a pattern of complaints that nobody has thought to compare. But spotting a connection is not the same as understanding it. Complaints may fall because the route has improved, or because the people who used it have given up. The figures cannot ask the people who stopped travelling. Someone has to go and find out.",
+        "I would start by giving a person or team responsibility for problems that cross departmental lines, not by giving them unrestricted access to everybody’s files. Give them a way to ask narrow questions and an obligation to explain what they did with the answers. If somebody reports a problem with no obvious owner, there should be a place to take it without first becoming an expert in the organisation chart.",
+        "What interests me in the novel is how ordinary the explanation sounds. A system can be exactly as clever as its makers claim and still have no reason to ask a question that was assigned to nobody. Getting every part to work is an achievement. Knowing whether the parts are working together is a different job."
+      ]
     }
   ]
 }
