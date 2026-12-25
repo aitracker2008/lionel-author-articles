@@ -157,6 +157,24 @@
         "I would start by giving a person or team responsibility for problems that cross departmental lines, not by giving them unrestricted access to everybody’s files. Give them a way to ask narrow questions and an obligation to explain what they did with the answers. If somebody reports a problem with no obvious owner, there should be a place to take it without first becoming an expert in the organisation chart.",
         "What interests me in the novel is how ordinary the explanation sounds. A system can be exactly as clever as its makers claim and still have no reason to ask a question that was assigned to nobody. Getting every part to work is an achievement. Knowing whether the parts are working together is a different job."
       ]
+    },
+    {
+      "slug": "2026-12-25-a-voice-is-not-a-reason-to-trust",
+      "date": "2026-12-25",
+      "title": "A voice is not a reason to trust",
+      "summary": "Thomas Ellery’s warning in The Human Harvest prompts a question for the age of AI: what would justify trusting a system, regardless of how it sounds?",
+      "image": "images/de0/quotes/DE0_B3_Character_06.png",
+      "book": "DE.0: The Human Harvest",
+      "quote": "Then you should be extremely careful about whom you trust.",
+      "attribution": "Thomas Ellery, DE.0: The Human Harvest, Book Three, Chapter Five, “The Living Machine”, p. 256 (2026 manuscript).",
+      "paragraphs": [
+        "Picture two announcements at a station. The first apologises warmly and promises the next train will arrive in five minutes. The second says the signal has failed and the time of the next train is unknown. The warmer voice might make waiting feel less irritating. It tells you nothing about which announcement should guide your decision to leave the platform.",
+        "Thomas Ellery’s warning in The Human Harvest is advice from one person to another. Yet it raises a question I keep coming back to when I think about AI: if a system sounds like someone you could trust, what have you actually learned about the system? You’ve learned something about its tone. You may have learned nothing about where its answer came from.",
+        "There is a place for warmth. Instructions can be clear and humane without being stiff. The trouble starts when the reassuring style does work that ought to be done by evidence. A courteous system can tell you what it knows, what it has inferred and what it cannot check. You should not have to guess which of the three you are reading from the confidence of its phrasing.",
+        "I would also stop talking about trust as though it applied to everything a system does. I might trust the station display to report a platform change and still refuse to let it plan a journey that depends on step-free access unless I can check the lifts. Trust is a decision about what to rely on, in a particular situation, given what it would cost to get it wrong.",
+        "That has a practical consequence for anyone building an AI service. If the tool is giving advice that matters, let the user inspect the source, see how old it is and find out what happens if the advice is wrong. If the system does not know, let it say so without dressing the admission up as reassurance. The person making the decision can do more with an honest limit than with an unexpected show of sympathy.",
+        "I don’t read Ellery’s warning as an invitation to distrust everyone. A life in which nothing can be relied on is scarcely liveable. I read it as a reminder to ask what would justify relying on this person, or this system, for this particular thing. A friendly voice can make the question easier to ask. It cannot answer it."
+      ]
     }
   ]
 }
