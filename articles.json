@@ -175,6 +175,24 @@
         "That has a practical consequence for anyone building an AI service. If the tool is giving advice that matters, let the user inspect the source, see how old it is and find out what happens if the advice is wrong. If the system does not know, let it say so without dressing the admission up as reassurance. The person making the decision can do more with an honest limit than with an unexpected show of sympathy.",
         "I don’t read Ellery’s warning as an invitation to distrust everyone. A life in which nothing can be relied on is scarcely liveable. I read it as a reminder to ask what would justify relying on this person, or this system, for this particular thing. A friendly voice can make the question easier to ask. It cannot answer it."
       ]
+    },
+    {
+      "slug": "2026-12-26-when-does-a-shared-rule-become-someone-elses-veto",
+      "date": "2026-12-26",
+      "title": "When does a shared rule become someone else’s veto?",
+      "summary": "A short exchange from The Age of SI asks whether a community can be free while accepting limits, and why it matters who can change those limits.",
+      "image": "images/de0/covers/book-1.jpg",
+      "book": "DE.0: The Age of SI",
+      "quote": "All political independence is subject to constraints.",
+      "attribution": "SI, DE.0: The Age of SI, Book One, Chapter Fourteen, “The Last Argument”, p. 518 (2026 manuscript).",
+      "paragraphs": [
+        "Suppose two villages share a river. One wants to build a new embankment. The other worries that it will send floodwater downstream. The first village cannot settle the matter simply by calling itself independent. Nor does the second acquire a permanent veto simply by being able to point to a risk. They need a way to find out what the proposal means for both places.",
+        "That is the useful part of SI’s answer in The Age of SI. A community cannot make itself free by pretending no one else exists. But the answer leaves a question open: who gets to decide what counts as a risk to others, and what can the two villages do if they think that decision is wrong?",
+        "I would be glad to have a capable AI model the river. It might show that a proposal the upstream village thinks harmless would leave houses downstream exposed. It might also show that an objection many people find convincing rests on a mistaken assumption. In either case, the villages should be able to see what the model assumes and ask what changes if those assumptions are wrong.",
+        "Now imagine that the same system sets the acceptable level of risk, grants permission and rules on its own appeal. The quality of the flood model has not necessarily changed. What has changed is the position of the villages. They can provide evidence, but they can no longer decide together whether the rule still serves them.",
+        "A shared rule should be harder to change than a single person’s preference; otherwise the people downstream could never count on it. That does not mean it should be impossible to change. A review can ask whether the rule still fits, give both communities a hearing and leave a record of what was decided. The power to revisit a rule is part of what makes agreeing to it different from merely complying.",
+        "The interesting question to me is not whether freedom can survive a limit. It is whether the people living with the limit have any part in deciding what it is for. A machine could help them see the river more clearly. I would not use that achievement as a reason to let it own the river."
+      ]
     }
   ]
 }
