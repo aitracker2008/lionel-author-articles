@@ -193,6 +193,24 @@
         "A shared rule should be harder to change than a single person’s preference; otherwise the people downstream could never count on it. That does not mean it should be impossible to change. A review can ask whether the rule still fits, give both communities a hearing and leave a record of what was decided. The power to revisit a rule is part of what makes agreeing to it different from merely complying.",
         "The interesting question to me is not whether freedom can survive a limit. It is whether the people living with the limit have any part in deciding what it is for. A machine could help them see the river more clearly. I would not use that achievement as a reason to let it own the river."
       ]
+    },
+    {
+      "slug": "2026-12-27-when-the-water-runs-short-who-moves-first",
+      "date": "2026-12-27",
+      "title": "When the water runs short, who moves first?",
+      "summary": "A line from The Illusion of Freedom meets the opening water dilemma of the forthcoming DE.0: In Defence of AI. What if the people who understand a problem cannot act on it?",
+      "image": "images/de0/quotes/DE0_B2_Character_04.png",
+      "book": "DE.0: The Illusion of Freedom",
+      "quote": "Sometimes we understand one another perfectly well and are prevented from acting by people who would prefer us not to.",
+      "attribution": "Miriam Sarel, DE.0: The Illusion of Freedom, Book Two, Chapter Five, “The Price of Independence”, p. 198 (2026 manuscript).",
+      "paragraphs": [
+        "Imagine a town in a long dry spell. The reservoir serves households, farms and a computing facility. The people running each of them can see that something must give. Nobody wants to cut back first if that simply leaves more water for the others. That is not a disagreement about how much water is left. It is a disagreement about who will bear the cost of doing something about it.",
+        "Miriam Sarel makes a similar distinction in The Illusion of Freedom. People can understand one another perfectly well and still be unable to act. In the novel that observation comes out of politics. It also helps explain why giving everyone a more accurate forecast need not settle a dispute about who should change what they do.",
+        "In my forthcoming nonfiction companion, DE.0: In Defence of AI, I take the water dilemma to an extreme. What if a future superintelligence could keep operating only by drawing on water that people and ecosystems need to survive? That is a thought experiment, not a prediction about today’s AI or a claim about what current data centres consume. It asks what limits people would have to put in place before anyone faced that choice.",
+        "Start with what can be stopped. If some computing workloads can wait, who can order them to do so? If the company says that cutting them would interrupt a service the town depends on, who can check that claim? And if restrictions are to apply when the water falls below a set point, do they apply automatically to everyone covered by the agreement, or only to those willing to volunteer?",
+        "I would want the people setting the rules to protect basic human and ecological needs first, and to make exceptions public. An independent review could check the figures and the claimed trade-offs. The authority to curb consumption would still have to belong to accountable people who can act before the crisis, not to an operator marking its own homework or to a system weighing its own continued operation.",
+        "The question I want readers to take away is not whether the machine would be kind. It is whether the first person willing to conserve water can be sure that their restraint counts for something. If we can’t answer that while the reservoir is still full, a more intelligent forecast may simply give us a more precise date for the argument."
+      ]
     }
   ]
 }
