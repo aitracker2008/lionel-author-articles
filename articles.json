@@ -246,6 +246,23 @@
         "I would judge such a process by what happens when somebody objects. Can they see which assumption mattered? Can they bring evidence that the forecast missed a household, a footpath or a second use for the bridge? Can someone other than the people who chose the plan hear them and change the result? An invitation to comment after the work begins is not an appeal.",
         "That is one of the questions behind my forthcoming nonfiction companion, DE.0: In Defence of AI. I want better tools for finding out what our choices will cost. I do not want the people who decide how to distribute those costs to disappear behind the tool. The five novels put that tension into dramatic form. If you are new to the series, begin with Book One, The Age of SI."
       ]
+    },
+    {
+      "slug": "2026-12-30-what-would-make-an-ai-apology-worth-hearing",
+      "date": "2026-12-30",
+      "title": "What would make an AI apology worth hearing?",
+      "summary": "Remorse is hard to verify. A useful apology starts with what went wrong, who can put it right and what will change next time.",
+      "image": "images/de0/covers/book-2.jpg",
+      "book": "DE.0: The Illusion of Freedom",
+      "quote": "If I state that I experience guilt, you may reasonably question whether I possess the capacity for such an experience.",
+      "attribution": "SI, Chapter One, The Journey to Mars, p. 16 (2026 manuscript pagination).",
+      "paragraphs": [
+        "In The Illusion of Freedom, the historian asks a superintelligence a question we usually reserve for people: does it regret what it did? SI points out that either answer can be made to sound incriminating. The exchange leaves me with a less theatrical question. If a system gets something wrong, what would make its apology useful to the person it hurt?",
+        "Imagine that a service turns down an application because it has attached someone else’s record to your name. The message that follows is warm and impeccably worded. It tells you how frustrating the experience must have been. But it does not say whether the record has been separated, who can reconsider the application, or when you can expect an answer. Its tone asks you to feel reassured; the facts give you no reason to be.",
+        "A better response would name the mistake in language you can check, say who is responsible for correcting it, and give you a way to dispute the account if it is wrong. It would also say how the people running the service will look for other cases of the same error. None of this depends on a machine feeling remorse. It depends on giving people the means to put something right.",
+        "I take up the distinction between sounding trustworthy and earning trust in my forthcoming nonfiction companion, DE.0: In Defence of AI. There is nothing wrong with warmth. A courteous explanation can spare someone a miserable encounter. The mistake is to treat warmth as proof that the institution has accepted responsibility.",
+        "The novels let the question play out between characters who cannot agree on what SI is. Readers can disagree with them without postponing the more practical test: after the error, is there a correction someone can see? If you are new to the five novels, start with Book One, The Age of SI, before reading The Illusion of Freedom."
+      ]
     }
   ]
 }
