@@ -263,6 +263,23 @@
         "I take up the distinction between sounding trustworthy and earning trust in my forthcoming nonfiction companion, DE.0: In Defence of AI. There is nothing wrong with warmth. A courteous explanation can spare someone a miserable encounter. The mistake is to treat warmth as proof that the institution has accepted responsibility.",
         "The novels let the question play out between characters who cannot agree on what SI is. Readers can disagree with them without postponing the more practical test: after the error, is there a correction someone can see? If you are new to the five novels, start with Book One, The Age of SI, before reading The Illusion of Freedom."
       ]
+    },
+    {
+      "slug": "2026-12-31-who-gets-to-interpret-our-rules",
+      "date": "2026-12-31",
+      "title": "Who gets to interpret our rules?",
+      "summary": "Common safeguards do not require a single voice. An AI system can explain a rule without becoming the only authority allowed to interpret it.",
+      "image": "images/de0/quotes/DE0_B3_Character_03.png",
+      "book": "DE.0: The Human Harvest",
+      "quote": "Then he began deciding which traditions were acceptable, who could interpret them and what punishment should follow if somebody disagreed.",
+      "attribution": "Miriam Sarel, Chapter Four, The Unholy Alliance, p. 130 (2026 manuscript pagination).",
+      "paragraphs": [
+        "In The Human Harvest, Miriam Sarel describes a man who begins by promising to defend a community’s traditions. The question she raises is not whether the traditions are worth keeping. It is whether the people who live by them can still disagree about what they mean once someone claims the right to speak for all of them.",
+        "Imagine asking two AI tools whether a town should close its library on quieter days. One counts only visits. The other notices that the library offers some residents their only place to use a computer. That difference is worth making visible. The first tool may be right about the footfall and still leave out the strongest reason for keeping the doors open.",
+        "Two answers are not automatically better than one. An invented figure deserves no more standing because several systems repeat it. I would require each tool to show its sources, say what it counted and identify what is still unknown. Where the systems disagree about priorities rather than facts, the people deciding should be able to see the difference and explain which priority they chose.",
+        "This is one of the arguments in my forthcoming DE.0: In Defence of AI. Common safeguards are worth having. They do not require a single system licensed to tell us what those safeguards mean in every case. I would rather have independent scrutiny, published reasons and a human route for appeal than an assurance that the system has already heard both sides.",
+        "The five DE.0 novels let those arguments get in the way of people’s plans, where they matter more than they do in a tidy debate. The Human Harvest is Book Three. If you are new to the series, begin with Book One, The Age of SI."
+      ]
     }
   ]
 }
