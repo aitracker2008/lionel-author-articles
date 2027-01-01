@@ -280,6 +280,23 @@
         "This is one of the arguments in my forthcoming DE.0: In Defence of AI. Common safeguards are worth having. They do not require a single system licensed to tell us what those safeguards mean in every case. I would rather have independent scrutiny, published reasons and a human route for appeal than an assurance that the system has already heard both sides.",
         "The five DE.0 novels let those arguments get in the way of people’s plans, where they matter more than they do in a tidy debate. The Human Harvest is Book Three. If you are new to the series, begin with Book One, The Age of SI."
       ]
+    },
+    {
+      "slug": "2027-01-01-when-the-evidence-only-takes-you-so-far",
+      "date": "2027-01-01",
+      "title": "When the evidence only takes you so far",
+      "summary": "A system may answer a narrow question correctly without settling what we really want to know. That is when we need it to show the limits of its answer.",
+      "image": "images/de0/covers/book-4.jpg",
+      "book": "DE.0: The God That Acts",
+      "quote": "It is the only answer the evidence permits.",
+      "attribution": "Elian Rohe, Chapter Five, The Transfer, p. 82 (2026 paperback interior).",
+      "paragraphs": [
+        "In The God That Acts, Elian Rohe is pressed for a broader answer than the evidence will support. His reply interests me because it is neither a refusal to think nor an exercise in smoothing over uncertainty. It says where the answer stops.",
+        "Imagine asking an AI to judge whether a new bus timetable has made a town easier to get around. Its records show that services were more punctual last month. That is useful. It is not proof that more people can get to work: a bus can arrive on time and no longer stop where those people live. A useful system should say both things, especially if the person asking would rather publish the first.",
+        "There is something practical to demand here. Ask which records the answer rests on, what those records leave out, and which observation would change the conclusion. If the data cover only the buses that ran, the experience of someone whose route disappeared is not a contradiction. It is a piece of the question the records never touched.",
+        "My forthcoming nonfiction companion, DE.0: In Defence of AI, argues for tools that inform rather than persuade. Independent reviewers ought to be able to ask whether the question changed between the briefing and the conclusion. The purpose is not to make every decision slow. It is to give people an honest account before they decide for themselves.",
+        "The five DE.0 novels let me give those disputes dramatic stakes. The God That Acts is Book Four. If you are new to the series, start with Book One, The Age of SI."
+      ]
     }
   ]
 }
